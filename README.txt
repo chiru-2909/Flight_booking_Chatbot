@@ -1,105 +1,93 @@
-# Airline Chatbot Pro
 
-![Airline Chatbot](https://img.shields.io/badge/Airline-Chatbot-blue)
-![Python](https://img.shields.io/badge/Python-3.11-green)
-![Flask](https://img.shields.io/badge/Flask-Web-green)
+# ✈️ Airline Chatbot Pro
 
-**Airline Chatbot Pro** is an advanced, interactive web-based chatbot application designed to enhance airline customer service. Built with Python and web technologies, this project allows users to check flights, book tickets, check PNR status, and get real-time flight details in a user-friendly interface.
+## Overview
+
+**Airline Chatbot Pro** is an advanced web-based chatbot designed to simplify airline bookings, provide PNR and ticket status, and enhance the user experience with a friendly and intuitive interface. Users can interact with the chatbot to get real-time flight details, book tickets, and check official airline information seamlessly.
 
 ---
 
-## Features
+## Repo Name
 
-* ✈️ **Flight Booking**: Search for available flights, select preferred seats, and book tickets.
-* 📄 **PNR Status Checking**: Check ticket confirmation and travel details using PNR number.
-* 🕒 **Flight Details**: View flight timings, source, destination, and airline information.
-* 🤖 **Interactive Chatbot**: AI-powered assistant to guide users through bookings and inquiries.
-* 📱 **Responsive UI/UX**: Modern, mobile-friendly interface.
-* 🏢 **Official Airline Descriptions**: Displays authentic airline information after each booking.
-* 🌐 **Favicon and Branding**: Customized airline icon for browser tab.
+Flight_booking_Chatbot
 
 ---
 
 ## Tech Stack
 
-* **Backend**: Python (Flask)
-* **Frontend**: HTML, CSS, JavaScript
-* **Data Handling**: JSON or CSV files for flight data
-* **Styling**: Responsive custom CSS
-* **Browser Support**: Chrome, Edge, Firefox, Mobile Browsers
+* **Frontend:** HTML, CSS, JavaScript
+* **Backend:** Python (Flask)
+* **Database:** SQLite / JSON-based storage
+* **Other Tools:** Bootstrap (UI/UX enhancement), AJAX (asynchronous requests)
 
 ---
 
-## Installation
+## Features
+
+* ✅ Real-time flight search and booking
+* ✅ PNR status checking and ticket details
+* ✅ Chatbot interface for queries and flight assistance
+* ✅ Auto-generated flight numbers after booking
+* ✅ Official airline description included in chatbot responses
+* ✅ Modern and responsive UI/UX
+* ✅ Favicon for browser tab
+
+---
+
+## Installation & Setup
 
 1. Clone the repository:
 
-   ```bash
-   git clone https://github.com/yourusername/airline-chatbot-pro.git
-   ```
+```bash
+git clone https://github.com/yourusername/AirlineChatbot_Pro.git
+```
+
 2. Navigate to the project folder:
 
-   ```bash
-   cd airline-chatbot-pro
-   ```
+```bash
+cd AirlineChatbot_Pro
+```
+
 3. Create and activate a virtual environment:
 
-   ```bash
-   python -m venv venv
-   # Windows
-   venv\Scripts\activate
-   # macOS/Linux
-   source venv/bin/activate
-   ```
+```bash
+python -m venv venv
+venv\Scripts\activate  # For Windows
+source venv/bin/activate  # For Linux/Mac
+```
+
 4. Install dependencies:
 
-   ```bash
-   pip install -r requirements.txt
-   ```
-5. Run the Flask server:
+```bash
+pip install -r requirements.txt
+```
 
-   ```bash
-   python app.py
-   ```
-6. Open your browser at:
+5. Run the Flask application:
 
-   ```
-   http://127.0.0.1:5000
-   ```
+```bash
+python app.py
+```
 
----
-
-## Project Structure
+6. Open your browser and navigate to:
 
 ```
-airline-chatbot-pro/
-│
-├─ static/
-│   ├─ css/       # Stylesheets
-│   ├─ js/        # Frontend scripts
-│   └─ images/    # Airline icons and images
-│
-├─ templates/
-│   ├─ index.html     # Landing page
-│   ├─ chat.html      # Chat interface
-│   └─ booking.html   # Flight booking page
-│
-├─ app.py             # Flask backend
-├─ flights.json       # Flight data storage
-├─ requirements.txt
-└─ README.md
+http://127.0.0.1:5000
 ```
 
 ---
 
-## License
+## How to Use
 
-This project is licensed under the MIT License – see the [LICENSE](LICENSE) file for details.
+1. Open the chatbot interface.
+2. Search for available flights and select your preferred one.
+3. Enter passenger details and confirm booking.
+4. Retrieve PNR and ticket details from the “PNR Status” section.
+5. Chat with the bot for official airline information, flight details, or general queries.
 
 ---
 
-## Future Enhancements
+## Official Description
 
-* Integration with live airline APIs for real-time booking.
-* Multi-language support.
-* Advanced AI-powered chatbot with NLP capabilities.
+Airline Chatbot Pro - revolutionizes airline bookings by providing an intelligent chatbot that assists users at every step. From flight search to booking confirmation and PNR status checking, this chatbot ensures a seamless experience with minimal effort.
+
+---
