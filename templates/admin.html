@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin</title><link rel="stylesheet" href="/static/css/style.css"></head><body>
+<header class="topbar"><div class="wrap"><div class="brand"><img src="/static/img/logo.png" alt="logo"> <span>AirlineChatbot Pro</span></div>
+<nav class="nav"><a href="/">Home</a><a href="/chat">Chat</a><a href="/admin">Admin</a></nav></div></header>
+<main class="wrap"><h2>Recent Bookings</h2><div id="bookings" class="table"></div></main>
+<footer class="wrap footer"><div>© 2025 AirlineChatbot Pro — Demo</div></footer>
+<script>
+async function load(){const res=await fetch('/api/bookings');const j=await res.json();if(j.ok){
+  const el=document.getElementById('bookings'); el.innerHTML='';
+  j.bookings.forEach(b=>{const d=document.createElement('div'); d.className='row'; d.innerHTML=`<strong>${b.pnr}</strong> — ${b.name} (${b.email}) from ${b.from_city} to ${b.to_city} on ${b.depart_date}`; el.appendChild(d)})
+}}
+load();
+</script>
+</body></html>

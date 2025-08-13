@@ -1,0 +1,1202 @@
+[
+  {
+    "flight_no": "AI301",
+    "from_city": "Jaipur",
+    "to_city": "Delhi",
+    "depart_time": "2025-08-14 15:00",
+    "arrive_time": "2025-08-23 15:00",
+    "status": "Landed"
+  },
+  {
+    "flight_no": "AI302",
+    "from_city": "Mumbai",
+    "to_city": "Goa",
+    "depart_time": "2025-08-18 11:00",
+    "arrive_time": "2025-08-19 19:00",
+    "status": "Landed"
+  },
+  {
+    "flight_no": "AI303",
+    "from_city": "Vadodara",
+    "to_city": "Ahmedabad",
+    "depart_time": "2025-08-21 01:00",
+    "arrive_time": "2025-08-22 07:00",
+    "status": "Landed"
+  },
+  {
+    "flight_no": "AI304",
+    "from_city": "Chennai",
+    "to_city": "Hyderabad",
+    "depart_time": "2025-08-18 16:00",
+    "arrive_time": "2025-08-23 00:00",
+    "status": "Delayed"
+  },
+  {
+    "flight_no": "AI305",
+    "from_city": "Ahmedabad",
+    "to_city": "Mumbai",
+    "depart_time": "2025-08-17 17:00",
+    "arrive_time": "2025-08-22 15:00",
+    "status": "Scheduled"
+  },
+  {
+    "flight_no": "AI306",
+    "from_city": "Kolkata",
+    "to_city": "Delhi",
+    "depart_time": "2025-08-19 20:00",
+    "arrive_time": "2025-08-22 17:00",
+    "status": "On Time"
+  },
+  {
+    "flight_no": "AI307",
+    "from_city": "Lucknow",
+    "to_city": "Delhi",
+    "depart_time": "2025-08-18 10:00",
+    "arrive_time": "2025-08-13 21:00",
+    "status": "Scheduled"
+  },
+  {
+    "flight_no": "AI308",
+    "from_city": "Bhubaneswar",
+    "to_city": "Hyderabad",
+    "depart_time": "2025-08-14 06:00",
+    "arrive_time": "2025-08-20 15:00",
+    "status": "Cancelled"
+  },
+  {
+    "flight_no": "AI309",
+    "from_city": "Jaipur",
+    "to_city": "Delhi",
+    "depart_time": "2025-08-23 02:00",
+    "arrive_time": "2025-08-22 08:00",
+    "status": "Delayed"
+  },
+  {
+    "flight_no": "AI310",
+    "from_city": "Bengaluru",
+    "to_city": "Delhi",
+    "depart_time": "2025-08-22 21:00",
+    "arrive_time": "2025-08-23 08:00",
+    "status": "Scheduled"
+  },
+  {
+    "flight_no": "AI311",
+    "from_city": "Pune",
+    "to_city": "Bengaluru",
+    "depart_time": "2025-08-21 19:00",
+    "arrive_time": "2025-08-18 09:00",
+    "status": "Landed"
+  },
+  {
+    "flight_no": "AI312",
+    "from_city": "Chennai",
+    "to_city": "Hyderabad",
+    "depart_time": "2025-08-15 06:00",
+    "arrive_time": "2025-08-22 04:00",
+    "status": "Scheduled"
+  },
+  {
+    "flight_no": "AI313",
+    "from_city": "Ahmedabad",
+    "to_city": "Mumbai",
+    "depart_time": "2025-08-20 12:00",
+    "arrive_time": "2025-08-19 22:00",
+    "status": "Delayed"
+  },
+  {
+    "flight_no": "AI314",
+    "from_city": "Nagpur",
+    "to_city": "Pune",
+    "depart_time": "2025-08-15 20:00",
+    "arrive_time": "2025-08-16 07:00",
+    "status": "Cancelled"
+  },
+  {
+    "flight_no": "AI315",
+    "from_city": "Cochin",
+    "to_city": "Trivandrum",
+    "depart_time": "2025-08-16 13:00",
+    "arrive_time": "2025-08-15 23:00",
+    "status": "Cancelled"
+  },
+  {
+    "flight_no": "AI316",
+    "from_city": "Kolkata",
+    "to_city": "Delhi",
+    "depart_time": "2025-08-20 20:00",
+    "arrive_time": "2025-08-22 16:00",
+    "status": "Landed"
+  },
+  {
+    "flight_no": "AI317",
+    "from_city": "Lucknow",
+    "to_city": "Delhi",
+    "depart_time": "2025-08-22 12:00",
+    "arrive_time": "2025-08-17 21:00",
+    "status": "On Time"
+  },
+  {
+    "flight_no": "AI318",
+    "from_city": "Chennai",
+    "to_city": "Hyderabad",
+    "depart_time": "2025-08-15 02:00",
+    "arrive_time": "2025-08-19 02:00",
+    "status": "Delayed"
+  },
+  {
+    "flight_no": "AI319",
+    "from_city": "Indore",
+    "to_city": "Bhopal",
+    "depart_time": "2025-08-19 23:00",
+    "arrive_time": "2025-08-17 02:00",
+    "status": "Cancelled"
+  },
+  {
+    "flight_no": "AI320",
+    "from_city": "Kolkata",
+    "to_city": "Delhi",
+    "depart_time": "2025-08-17 14:00",
+    "arrive_time": "2025-08-20 21:00",
+    "status": "Boarding"
+  },
+  {
+    "flight_no": "AI321",
+    "from_city": "Goa",
+    "to_city": "Delhi",
+    "depart_time": "2025-08-15 11:00",
+    "arrive_time": "2025-08-13 19:00",
+    "status": "Scheduled"
+  },
+  {
+    "flight_no": "AI322",
+    "from_city": "Surat",
+    "to_city": "Mumbai",
+    "depart_time": "2025-08-21 08:00",
+    "arrive_time": "2025-08-18 08:00",
+    "status": "Scheduled"
+  },
+  {
+    "flight_no": "AI323",
+    "from_city": "Nagpur",
+    "to_city": "Pune",
+    "depart_time": "2025-08-16 02:00",
+    "arrive_time": "2025-08-16 07:00",
+    "status": "Scheduled"
+  },
+  {
+    "flight_no": "AI324",
+    "from_city": "Mumbai",
+    "to_city": "Goa",
+    "depart_time": "2025-08-18 04:00",
+    "arrive_time": "2025-08-16 12:00",
+    "status": "Scheduled"
+  },
+  {
+    "flight_no": "AI325",
+    "from_city": "Bengaluru",
+    "to_city": "Mumbai",
+    "depart_time": "2025-08-18 15:00",
+    "arrive_time": "2025-08-18 11:00",
+    "status": "Landed"
+  },
+  {
+    "flight_no": "AI326",
+    "from_city": "Cochin",
+    "to_city": "Trivandrum",
+    "depart_time": "2025-08-20 09:00",
+    "arrive_time": "2025-08-16 07:00",
+    "status": "On Time"
+  },
+  {
+    "flight_no": "AI327",
+    "from_city": "Pune",
+    "to_city": "Bengaluru",
+    "depart_time": "2025-08-17 19:00",
+    "arrive_time": "2025-08-20 11:00",
+    "status": "Landed"
+  },
+  {
+    "flight_no": "AI328",
+    "from_city": "Kolkata",
+    "to_city": "Delhi",
+    "depart_time": "2025-08-13 20:00",
+    "arrive_time": "2025-08-21 08:00",
+    "status": "Boarding"
+  },
+  {
+    "flight_no": "AI329",
+    "from_city": "Ahmedabad",
+    "to_city": "Mumbai",
+    "depart_time": "2025-08-23 03:00",
+    "arrive_time": "2025-08-14 11:00",
+    "status": "Delayed"
+  },
+  {
+    "flight_no": "AI330",
+    "from_city": "Indore",
+    "to_city": "Bhopal",
+    "depart_time": "2025-08-16 11:00",
+    "arrive_time": "2025-08-20 05:00",
+    "status": "Cancelled"
+  },
+  {
+    "flight_no": "AI331",
+    "from_city": "Nagpur",
+    "to_city": "Pune",
+    "depart_time": "2025-08-22 14:00",
+    "arrive_time": "2025-08-19 07:00",
+    "status": "On Time"
+  },
+  {
+    "flight_no": "AI332",
+    "from_city": "Surat",
+    "to_city": "Mumbai",
+    "depart_time": "2025-08-16 09:00",
+    "arrive_time": "2025-08-23 02:00",
+    "status": "Landed"
+  },
+  {
+    "flight_no": "AI333",
+    "from_city": "Lucknow",
+    "to_city": "Delhi",
+    "depart_time": "2025-08-15 00:00",
+    "arrive_time": "2025-08-21 04:00",
+    "status": "Delayed"
+  },
+  {
+    "flight_no": "AI334",
+    "from_city": "Surat",
+    "to_city": "Mumbai",
+    "depart_time": "2025-08-17 23:00",
+    "arrive_time": "2025-08-21 03:00",
+    "status": "Cancelled"
+  },
+  {
+    "flight_no": "AI335",
+    "from_city": "Vadodara",
+    "to_city": "Ahmedabad",
+    "depart_time": "2025-08-22 04:00",
+    "arrive_time": "2025-08-22 03:00",
+    "status": "On Time"
+  },
+  {
+    "flight_no": "AI336",
+    "from_city": "Surat",
+    "to_city": "Mumbai",
+    "depart_time": "2025-08-14 12:00",
+    "arrive_time": "2025-08-19 11:00",
+    "status": "Delayed"
+  },
+  {
+    "flight_no": "AI337",
+    "from_city": "Bengaluru",
+    "to_city": "Mumbai",
+    "depart_time": "2025-08-19 06:00",
+    "arrive_time": "2025-08-19 01:00",
+    "status": "Cancelled"
+  },
+  {
+    "flight_no": "AI338",
+    "from_city": "Ahmedabad",
+    "to_city": "Mumbai",
+    "depart_time": "2025-08-15 21:00",
+    "arrive_time": "2025-08-17 17:00",
+    "status": "Delayed"
+  },
+  {
+    "flight_no": "AI339",
+    "from_city": "Lucknow",
+    "to_city": "Delhi",
+    "depart_time": "2025-08-22 08:00",
+    "arrive_time": "2025-08-19 19:00",
+    "status": "Landed"
+  },
+  {
+    "flight_no": "AI340",
+    "from_city": "Vadodara",
+    "to_city": "Ahmedabad",
+    "depart_time": "2025-08-14 22:00",
+    "arrive_time": "2025-08-20 09:00",
+    "status": "Landed"
+  },
+  {
+    "flight_no": "AI341",
+    "from_city": "Vadodara",
+    "to_city": "Ahmedabad",
+    "depart_time": "2025-08-23 07:00",
+    "arrive_time": "2025-08-21 21:00",
+    "status": "On Time"
+  },
+  {
+    "flight_no": "AI342",
+    "from_city": "Vadodara",
+    "to_city": "Ahmedabad",
+    "depart_time": "2025-08-22 17:00",
+    "arrive_time": "2025-08-23 14:00",
+    "status": "Boarding"
+  },
+  {
+    "flight_no": "AI343",
+    "from_city": "Lucknow",
+    "to_city": "Delhi",
+    "depart_time": "2025-08-15 07:00",
+    "arrive_time": "2025-08-13 23:00",
+    "status": "On Time"
+  },
+  {
+    "flight_no": "AI344",
+    "from_city": "Nagpur",
+    "to_city": "Pune",
+    "depart_time": "2025-08-13 21:00",
+    "arrive_time": "2025-08-19 06:00",
+    "status": "On Time"
+  },
+  {
+    "flight_no": "AI345",
+    "from_city": "Goa",
+    "to_city": "Delhi",
+    "depart_time": "2025-08-22 01:00",
+    "arrive_time": "2025-08-13 16:00",
+    "status": "Delayed"
+  },
+  {
+    "flight_no": "AI346",
+    "from_city": "Pune",
+    "to_city": "Bengaluru",
+    "depart_time": "2025-08-22 10:00",
+    "arrive_time": "2025-08-14 12:00",
+    "status": "Landed"
+  },
+  {
+    "flight_no": "AI347",
+    "from_city": "Nagpur",
+    "to_city": "Pune",
+    "depart_time": "2025-08-22 23:00",
+    "arrive_time": "2025-08-13 17:00",
+    "status": "Scheduled"
+  },
+  {
+    "flight_no": "AI348",
+    "from_city": "Cochin",
+    "to_city": "Trivandrum",
+    "depart_time": "2025-08-21 06:00",
+    "arrive_time": "2025-08-17 13:00",
+    "status": "Cancelled"
+  },
+  {
+    "flight_no": "AI349",
+    "from_city": "Mumbai",
+    "to_city": "Goa",
+    "depart_time": "2025-08-15 03:00",
+    "arrive_time": "2025-08-15 09:00",
+    "status": "Landed"
+  },
+  {
+    "flight_no": "AI350",
+    "from_city": "Pune",
+    "to_city": "Bengaluru",
+    "depart_time": "2025-08-18 02:00",
+    "arrive_time": "2025-08-23 00:00",
+    "status": "On Time"
+  },
+  {
+    "flight_no": "AI351",
+    "from_city": "Bengaluru",
+    "to_city": "Mumbai",
+    "depart_time": "2025-08-19 10:00",
+    "arrive_time": "2025-08-21 07:00",
+    "status": "Boarding"
+  },
+  {
+    "flight_no": "AI352",
+    "from_city": "Goa",
+    "to_city": "Delhi",
+    "depart_time": "2025-08-19 04:00",
+    "arrive_time": "2025-08-20 00:00",
+    "status": "Landed"
+  },
+  {
+    "flight_no": "AI353",
+    "from_city": "Vadodara",
+    "to_city": "Ahmedabad",
+    "depart_time": "2025-08-21 00:00",
+    "arrive_time": "2025-08-20 05:00",
+    "status": "Scheduled"
+  },
+  {
+    "flight_no": "AI354",
+    "from_city": "Lucknow",
+    "to_city": "Delhi",
+    "depart_time": "2025-08-22 09:00",
+    "arrive_time": "2025-08-21 08:00",
+    "status": "On Time"
+  },
+  {
+    "flight_no": "AI355",
+    "from_city": "Kolkata",
+    "to_city": "Delhi",
+    "depart_time": "2025-08-19 08:00",
+    "arrive_time": "2025-08-23 03:00",
+    "status": "Scheduled"
+  },
+  {
+    "flight_no": "AI356",
+    "from_city": "Surat",
+    "to_city": "Mumbai",
+    "depart_time": "2025-08-22 07:00",
+    "arrive_time": "2025-08-20 21:00",
+    "status": "Boarding"
+  },
+  {
+    "flight_no": "AI357",
+    "from_city": "Bengaluru",
+    "to_city": "Mumbai",
+    "depart_time": "2025-08-14 04:00",
+    "arrive_time": "2025-08-17 17:00",
+    "status": "Boarding"
+  },
+  {
+    "flight_no": "AI358",
+    "from_city": "Mumbai",
+    "to_city": "Goa",
+    "depart_time": "2025-08-18 20:00",
+    "arrive_time": "2025-08-20 18:00",
+    "status": "Cancelled"
+  },
+  {
+    "flight_no": "AI359",
+    "from_city": "Nagpur",
+    "to_city": "Pune",
+    "depart_time": "2025-08-23 13:00",
+    "arrive_time": "2025-08-22 08:00",
+    "status": "Cancelled"
+  },
+  {
+    "flight_no": "AI360",
+    "from_city": "Indore",
+    "to_city": "Bhopal",
+    "depart_time": "2025-08-21 10:00",
+    "arrive_time": "2025-08-22 03:00",
+    "status": "On Time"
+  },
+  {
+    "flight_no": "AI361",
+    "from_city": "Jaipur",
+    "to_city": "Delhi",
+    "depart_time": "2025-08-15 20:00",
+    "arrive_time": "2025-08-14 02:00",
+    "status": "On Time"
+  },
+  {
+    "flight_no": "AI362",
+    "from_city": "Jaipur",
+    "to_city": "Delhi",
+    "depart_time": "2025-08-23 00:00",
+    "arrive_time": "2025-08-18 22:00",
+    "status": "Landed"
+  },
+  {
+    "flight_no": "AI363",
+    "from_city": "Bhubaneswar",
+    "to_city": "Hyderabad",
+    "depart_time": "2025-08-15 15:00",
+    "arrive_time": "2025-08-20 20:00",
+    "status": "Cancelled"
+  },
+  {
+    "flight_no": "AI364",
+    "from_city": "Bengaluru",
+    "to_city": "Mumbai",
+    "depart_time": "2025-08-20 01:00",
+    "arrive_time": "2025-08-20 10:00",
+    "status": "Boarding"
+  },
+  {
+    "flight_no": "AI365",
+    "from_city": "Surat",
+    "to_city": "Mumbai",
+    "depart_time": "2025-08-20 16:00",
+    "arrive_time": "2025-08-13 20:00",
+    "status": "Landed"
+  },
+  {
+    "flight_no": "AI366",
+    "from_city": "Jaipur",
+    "to_city": "Delhi",
+    "depart_time": "2025-08-18 01:00",
+    "arrive_time": "2025-08-19 01:00",
+    "status": "Scheduled"
+  },
+  {
+    "flight_no": "AI367",
+    "from_city": "Cochin",
+    "to_city": "Trivandrum",
+    "depart_time": "2025-08-21 04:00",
+    "arrive_time": "2025-08-19 23:00",
+    "status": "On Time"
+  },
+  {
+    "flight_no": "AI368",
+    "from_city": "Goa",
+    "to_city": "Delhi",
+    "depart_time": "2025-08-13 17:00",
+    "arrive_time": "2025-08-13 20:00",
+    "status": "Landed"
+  },
+  {
+    "flight_no": "AI369",
+    "from_city": "Indore",
+    "to_city": "Bhopal",
+    "depart_time": "2025-08-23 05:00",
+    "arrive_time": "2025-08-16 04:00",
+    "status": "On Time"
+  },
+  {
+    "flight_no": "AI370",
+    "from_city": "Goa",
+    "to_city": "Delhi",
+    "depart_time": "2025-08-16 15:00",
+    "arrive_time": "2025-08-23 14:00",
+    "status": "Scheduled"
+  },
+  {
+    "flight_no": "AI371",
+    "from_city": "Indore",
+    "to_city": "Bhopal",
+    "depart_time": "2025-08-23 07:00",
+    "arrive_time": "2025-08-20 03:00",
+    "status": "Delayed"
+  },
+  {
+    "flight_no": "AI372",
+    "from_city": "Vadodara",
+    "to_city": "Ahmedabad",
+    "depart_time": "2025-08-16 11:00",
+    "arrive_time": "2025-08-17 09:00",
+    "status": "Landed"
+  },
+  {
+    "flight_no": "AI373",
+    "from_city": "Cochin",
+    "to_city": "Trivandrum",
+    "depart_time": "2025-08-17 08:00",
+    "arrive_time": "2025-08-21 16:00",
+    "status": "Boarding"
+  },
+  {
+    "flight_no": "AI374",
+    "from_city": "Mumbai",
+    "to_city": "Goa",
+    "depart_time": "2025-08-21 08:00",
+    "arrive_time": "2025-08-20 22:00",
+    "status": "Cancelled"
+  },
+  {
+    "flight_no": "AI375",
+    "from_city": "Chennai",
+    "to_city": "Hyderabad",
+    "depart_time": "2025-08-23 01:00",
+    "arrive_time": "2025-08-17 14:00",
+    "status": "On Time"
+  },
+  {
+    "flight_no": "AI376",
+    "from_city": "Chennai",
+    "to_city": "Hyderabad",
+    "depart_time": "2025-08-22 10:00",
+    "arrive_time": "2025-08-16 16:00",
+    "status": "On Time"
+  },
+  {
+    "flight_no": "AI377",
+    "from_city": "Cochin",
+    "to_city": "Trivandrum",
+    "depart_time": "2025-08-15 13:00",
+    "arrive_time": "2025-08-20 19:00",
+    "status": "On Time"
+  },
+  {
+    "flight_no": "AI378",
+    "from_city": "Bhubaneswar",
+    "to_city": "Hyderabad",
+    "depart_time": "2025-08-21 16:00",
+    "arrive_time": "2025-08-16 20:00",
+    "status": "Landed"
+  },
+  {
+    "flight_no": "AI379",
+    "from_city": "Indore",
+    "to_city": "Bhopal",
+    "depart_time": "2025-08-16 06:00",
+    "arrive_time": "2025-08-13 17:00",
+    "status": "Cancelled"
+  },
+  {
+    "flight_no": "AI380",
+    "from_city": "Nagpur",
+    "to_city": "Pune",
+    "depart_time": "2025-08-20 23:00",
+    "arrive_time": "2025-08-14 14:00",
+    "status": "Landed"
+  },
+  {
+    "flight_no": "AI381",
+    "from_city": "Mumbai",
+    "to_city": "Goa",
+    "depart_time": "2025-08-20 20:00",
+    "arrive_time": "2025-08-19 09:00",
+    "status": "Scheduled"
+  },
+  {
+    "flight_no": "AI382",
+    "from_city": "Nagpur",
+    "to_city": "Pune",
+    "depart_time": "2025-08-20 04:00",
+    "arrive_time": "2025-08-21 05:00",
+    "status": "On Time"
+  },
+  {
+    "flight_no": "AI383",
+    "from_city": "Indore",
+    "to_city": "Bhopal",
+    "depart_time": "2025-08-20 14:00",
+    "arrive_time": "2025-08-14 05:00",
+    "status": "Landed"
+  },
+  {
+    "flight_no": "AI384",
+    "from_city": "Surat",
+    "to_city": "Mumbai",
+    "depart_time": "2025-08-13 18:00",
+    "arrive_time": "2025-08-22 09:00",
+    "status": "Delayed"
+  },
+  {
+    "flight_no": "AI385",
+    "from_city": "Chennai",
+    "to_city": "Hyderabad",
+    "depart_time": "2025-08-19 20:00",
+    "arrive_time": "2025-08-19 21:00",
+    "status": "Boarding"
+  },
+  {
+    "flight_no": "AI386",
+    "from_city": "Chennai",
+    "to_city": "Hyderabad",
+    "depart_time": "2025-08-16 03:00",
+    "arrive_time": "2025-08-14 07:00",
+    "status": "Landed"
+  },
+  {
+    "flight_no": "AI387",
+    "from_city": "Bhubaneswar",
+    "to_city": "Hyderabad",
+    "depart_time": "2025-08-19 05:00",
+    "arrive_time": "2025-08-14 15:00",
+    "status": "Boarding"
+  },
+  {
+    "flight_no": "AI388",
+    "from_city": "Ahmedabad",
+    "to_city": "Mumbai",
+    "depart_time": "2025-08-17 17:00",
+    "arrive_time": "2025-08-16 21:00",
+    "status": "Landed"
+  },
+  {
+    "flight_no": "AI389",
+    "from_city": "Goa",
+    "to_city": "Delhi",
+    "depart_time": "2025-08-18 21:00",
+    "arrive_time": "2025-08-17 20:00",
+    "status": "On Time"
+  },
+  {
+    "flight_no": "AI390",
+    "from_city": "Pune",
+    "to_city": "Bengaluru",
+    "depart_time": "2025-08-20 09:00",
+    "arrive_time": "2025-08-23 10:00",
+    "status": "Scheduled"
+  },
+  {
+    "flight_no": "AI391",
+    "from_city": "Bengaluru",
+    "to_city": "Delhi",
+    "depart_time": "2025-08-16 23:00",
+    "arrive_time": "2025-08-14 01:00",
+    "status": "Scheduled"
+  },
+  {
+    "flight_no": "AI392",
+    "from_city": "Mumbai",
+    "to_city": "Goa",
+    "depart_time": "2025-08-15 18:00",
+    "arrive_time": "2025-08-17 06:00",
+    "status": "Cancelled"
+  },
+  {
+    "flight_no": "AI393",
+    "from_city": "Ahmedabad",
+    "to_city": "Mumbai",
+    "depart_time": "2025-08-18 19:00",
+    "arrive_time": "2025-08-18 16:00",
+    "status": "Cancelled"
+  },
+  {
+    "flight_no": "AI394",
+    "from_city": "Lucknow",
+    "to_city": "Delhi",
+    "depart_time": "2025-08-20 07:00",
+    "arrive_time": "2025-08-17 22:00",
+    "status": "On Time"
+  },
+  {
+    "flight_no": "AI395",
+    "from_city": "Surat",
+    "to_city": "Mumbai",
+    "depart_time": "2025-08-19 14:00",
+    "arrive_time": "2025-08-20 06:00",
+    "status": "Boarding"
+  },
+  {
+    "flight_no": "AI396",
+    "from_city": "Surat",
+    "to_city": "Mumbai",
+    "depart_time": "2025-08-15 13:00",
+    "arrive_time": "2025-08-16 23:00",
+    "status": "Delayed"
+  },
+  {
+    "flight_no": "AI397",
+    "from_city": "Nagpur",
+    "to_city": "Pune",
+    "depart_time": "2025-08-20 04:00",
+    "arrive_time": "2025-08-20 03:00",
+    "status": "Landed"
+  },
+  {
+    "flight_no": "AI398",
+    "from_city": "Kolkata",
+    "to_city": "Delhi",
+    "depart_time": "2025-08-18 03:00",
+    "arrive_time": "2025-08-20 01:00",
+    "status": "Scheduled"
+  },
+  {
+    "flight_no": "AI399",
+    "from_city": "Bengaluru",
+    "to_city": "Mumbai",
+    "depart_time": "2025-08-23 02:00",
+    "arrive_time": "2025-08-18 08:00",
+    "status": "On Time"
+  },
+  {
+    "flight_no": "AI400",
+    "from_city": "Vadodara",
+    "to_city": "Ahmedabad",
+    "depart_time": "2025-08-23 03:00",
+    "arrive_time": "2025-08-22 10:00",
+    "status": "Delayed"
+  },
+  {
+    "flight_no": "AI401",
+    "from_city": "Bengaluru",
+    "to_city": "Mumbai",
+    "depart_time": "2025-08-19 07:00",
+    "arrive_time": "2025-08-15 19:00",
+    "status": "Scheduled"
+  },
+  {
+    "flight_no": "AI402",
+    "from_city": "Bhubaneswar",
+    "to_city": "Hyderabad",
+    "depart_time": "2025-08-14 06:00",
+    "arrive_time": "2025-08-19 22:00",
+    "status": "Boarding"
+  },
+  {
+    "flight_no": "AI403",
+    "from_city": "Pune",
+    "to_city": "Bengaluru",
+    "depart_time": "2025-08-15 10:00",
+    "arrive_time": "2025-08-18 22:00",
+    "status": "On Time"
+  },
+  {
+    "flight_no": "AI404",
+    "from_city": "Mumbai",
+    "to_city": "Goa",
+    "depart_time": "2025-08-15 09:00",
+    "arrive_time": "2025-08-19 18:00",
+    "status": "Boarding"
+  },
+  {
+    "flight_no": "AI405",
+    "from_city": "Jaipur",
+    "to_city": "Delhi",
+    "depart_time": "2025-08-14 19:00",
+    "arrive_time": "2025-08-14 07:00",
+    "status": "Scheduled"
+  },
+  {
+    "flight_no": "AI406",
+    "from_city": "Goa",
+    "to_city": "Delhi",
+    "depart_time": "2025-08-21 23:00",
+    "arrive_time": "2025-08-21 21:00",
+    "status": "Cancelled"
+  },
+  {
+    "flight_no": "AI407",
+    "from_city": "Chennai",
+    "to_city": "Hyderabad",
+    "depart_time": "2025-08-18 20:00",
+    "arrive_time": "2025-08-23 07:00",
+    "status": "On Time"
+  },
+  {
+    "flight_no": "AI408",
+    "from_city": "Vadodara",
+    "to_city": "Ahmedabad",
+    "depart_time": "2025-08-21 10:00",
+    "arrive_time": "2025-08-19 15:00",
+    "status": "Landed"
+  },
+  {
+    "flight_no": "AI409",
+    "from_city": "Goa",
+    "to_city": "Delhi",
+    "depart_time": "2025-08-21 08:00",
+    "arrive_time": "2025-08-23 15:00",
+    "status": "Cancelled"
+  },
+  {
+    "flight_no": "AI410",
+    "from_city": "Pune",
+    "to_city": "Bengaluru",
+    "depart_time": "2025-08-22 05:00",
+    "arrive_time": "2025-08-14 05:00",
+    "status": "Scheduled"
+  },
+  {
+    "flight_no": "AI411",
+    "from_city": "Surat",
+    "to_city": "Mumbai",
+    "depart_time": "2025-08-18 13:00",
+    "arrive_time": "2025-08-22 07:00",
+    "status": "Cancelled"
+  },
+  {
+    "flight_no": "AI412",
+    "from_city": "Indore",
+    "to_city": "Bhopal",
+    "depart_time": "2025-08-23 03:00",
+    "arrive_time": "2025-08-16 20:00",
+    "status": "Delayed"
+  },
+  {
+    "flight_no": "AI413",
+    "from_city": "Jaipur",
+    "to_city": "Delhi",
+    "depart_time": "2025-08-22 12:00",
+    "arrive_time": "2025-08-21 14:00",
+    "status": "Landed"
+  },
+  {
+    "flight_no": "AI414",
+    "from_city": "Jaipur",
+    "to_city": "Delhi",
+    "depart_time": "2025-08-23 12:00",
+    "arrive_time": "2025-08-21 15:00",
+    "status": "Delayed"
+  },
+  {
+    "flight_no": "AI415",
+    "from_city": "Cochin",
+    "to_city": "Trivandrum",
+    "depart_time": "2025-08-18 11:00",
+    "arrive_time": "2025-08-17 06:00",
+    "status": "Landed"
+  },
+  {
+    "flight_no": "AI416",
+    "from_city": "Kolkata",
+    "to_city": "Delhi",
+    "depart_time": "2025-08-18 20:00",
+    "arrive_time": "2025-08-14 05:00",
+    "status": "Cancelled"
+  },
+  {
+    "flight_no": "AI417",
+    "from_city": "Mumbai",
+    "to_city": "Goa",
+    "depart_time": "2025-08-15 13:00",
+    "arrive_time": "2025-08-22 18:00",
+    "status": "Scheduled"
+  },
+  {
+    "flight_no": "AI418",
+    "from_city": "Bengaluru",
+    "to_city": "Mumbai",
+    "depart_time": "2025-08-18 08:00",
+    "arrive_time": "2025-08-15 11:00",
+    "status": "Scheduled"
+  },
+  {
+    "flight_no": "AI419",
+    "from_city": "Bengaluru",
+    "to_city": "Delhi",
+    "depart_time": "2025-08-19 15:00",
+    "arrive_time": "2025-08-18 23:00",
+    "status": "Scheduled"
+  },
+  {
+    "flight_no": "AI420",
+    "from_city": "Bengaluru",
+    "to_city": "Mumbai",
+    "depart_time": "2025-08-16 01:00",
+    "arrive_time": "2025-08-18 13:00",
+    "status": "Landed"
+  },
+  {
+    "flight_no": "AI421",
+    "from_city": "Bhubaneswar",
+    "to_city": "Hyderabad",
+    "depart_time": "2025-08-21 10:00",
+    "arrive_time": "2025-08-23 09:00",
+    "status": "Scheduled"
+  },
+  {
+    "flight_no": "AI422",
+    "from_city": "Ahmedabad",
+    "to_city": "Mumbai",
+    "depart_time": "2025-08-19 03:00",
+    "arrive_time": "2025-08-14 17:00",
+    "status": "Cancelled"
+  },
+  {
+    "flight_no": "AI423",
+    "from_city": "Bengaluru",
+    "to_city": "Delhi",
+    "depart_time": "2025-08-18 06:00",
+    "arrive_time": "2025-08-22 16:00",
+    "status": "Landed"
+  },
+  {
+    "flight_no": "AI424",
+    "from_city": "Lucknow",
+    "to_city": "Delhi",
+    "depart_time": "2025-08-15 08:00",
+    "arrive_time": "2025-08-22 17:00",
+    "status": "Cancelled"
+  },
+  {
+    "flight_no": "AI425",
+    "from_city": "Cochin",
+    "to_city": "Trivandrum",
+    "depart_time": "2025-08-16 17:00",
+    "arrive_time": "2025-08-22 19:00",
+    "status": "Delayed"
+  },
+  {
+    "flight_no": "AI426",
+    "from_city": "Kolkata",
+    "to_city": "Delhi",
+    "depart_time": "2025-08-22 14:00",
+    "arrive_time": "2025-08-21 07:00",
+    "status": "Landed"
+  },
+  {
+    "flight_no": "AI427",
+    "from_city": "Pune",
+    "to_city": "Bengaluru",
+    "depart_time": "2025-08-21 16:00",
+    "arrive_time": "2025-08-16 17:00",
+    "status": "Scheduled"
+  },
+  {
+    "flight_no": "AI428",
+    "from_city": "Kolkata",
+    "to_city": "Delhi",
+    "depart_time": "2025-08-21 13:00",
+    "arrive_time": "2025-08-20 03:00",
+    "status": "Delayed"
+  },
+  {
+    "flight_no": "AI429",
+    "from_city": "Lucknow",
+    "to_city": "Delhi",
+    "depart_time": "2025-08-15 12:00",
+    "arrive_time": "2025-08-17 05:00",
+    "status": "Landed"
+  },
+  {
+    "flight_no": "AI430",
+    "from_city": "Surat",
+    "to_city": "Mumbai",
+    "depart_time": "2025-08-20 08:00",
+    "arrive_time": "2025-08-20 21:00",
+    "status": "Scheduled"
+  },
+  {
+    "flight_no": "AI431",
+    "from_city": "Nagpur",
+    "to_city": "Pune",
+    "depart_time": "2025-08-15 01:00",
+    "arrive_time": "2025-08-15 23:00",
+    "status": "Cancelled"
+  },
+  {
+    "flight_no": "AI432",
+    "from_city": "Ahmedabad",
+    "to_city": "Mumbai",
+    "depart_time": "2025-08-17 06:00",
+    "arrive_time": "2025-08-20 06:00",
+    "status": "Delayed"
+  },
+  {
+    "flight_no": "AI433",
+    "from_city": "Vadodara",
+    "to_city": "Ahmedabad",
+    "depart_time": "2025-08-17 22:00",
+    "arrive_time": "2025-08-21 00:00",
+    "status": "Delayed"
+  },
+  {
+    "flight_no": "AI434",
+    "from_city": "Lucknow",
+    "to_city": "Delhi",
+    "depart_time": "2025-08-20 15:00",
+    "arrive_time": "2025-08-19 20:00",
+    "status": "Scheduled"
+  },
+  {
+    "flight_no": "AI435",
+    "from_city": "Pune",
+    "to_city": "Bengaluru",
+    "depart_time": "2025-08-19 10:00",
+    "arrive_time": "2025-08-21 07:00",
+    "status": "Boarding"
+  },
+  {
+    "flight_no": "AI436",
+    "from_city": "Mumbai",
+    "to_city": "Goa",
+    "depart_time": "2025-08-13 19:00",
+    "arrive_time": "2025-08-16 23:00",
+    "status": "Delayed"
+  },
+  {
+    "flight_no": "AI437",
+    "from_city": "Ahmedabad",
+    "to_city": "Mumbai",
+    "depart_time": "2025-08-14 05:00",
+    "arrive_time": "2025-08-13 16:00",
+    "status": "Boarding"
+  },
+  {
+    "flight_no": "AI438",
+    "from_city": "Indore",
+    "to_city": "Bhopal",
+    "depart_time": "2025-08-18 19:00",
+    "arrive_time": "2025-08-14 14:00",
+    "status": "Scheduled"
+  },
+  {
+    "flight_no": "AI439",
+    "from_city": "Cochin",
+    "to_city": "Trivandrum",
+    "depart_time": "2025-08-16 17:00",
+    "arrive_time": "2025-08-21 15:00",
+    "status": "Landed"
+  },
+  {
+    "flight_no": "AI440",
+    "from_city": "Cochin",
+    "to_city": "Trivandrum",
+    "depart_time": "2025-08-15 19:00",
+    "arrive_time": "2025-08-20 19:00",
+    "status": "On Time"
+  },
+  {
+    "flight_no": "AI441",
+    "from_city": "Indore",
+    "to_city": "Bhopal",
+    "depart_time": "2025-08-16 11:00",
+    "arrive_time": "2025-08-20 21:00",
+    "status": "Scheduled"
+  },
+  {
+    "flight_no": "AI442",
+    "from_city": "Mumbai",
+    "to_city": "Goa",
+    "depart_time": "2025-08-16 12:00",
+    "arrive_time": "2025-08-21 09:00",
+    "status": "Delayed"
+  },
+  {
+    "flight_no": "AI443",
+    "from_city": "Ahmedabad",
+    "to_city": "Mumbai",
+    "depart_time": "2025-08-15 16:00",
+    "arrive_time": "2025-08-18 19:00",
+    "status": "On Time"
+  },
+  {
+    "flight_no": "AI444",
+    "from_city": "Bengaluru",
+    "to_city": "Mumbai",
+    "depart_time": "2025-08-14 17:00",
+    "arrive_time": "2025-08-21 10:00",
+    "status": "Landed"
+  },
+  {
+    "flight_no": "AI445",
+    "from_city": "Pune",
+    "to_city": "Bengaluru",
+    "depart_time": "2025-08-17 15:00",
+    "arrive_time": "2025-08-17 20:00",
+    "status": "Scheduled"
+  },
+  {
+    "flight_no": "AI446",
+    "from_city": "Bhubaneswar",
+    "to_city": "Hyderabad",
+    "depart_time": "2025-08-20 04:00",
+    "arrive_time": "2025-08-13 21:00",
+    "status": "Cancelled"
+  },
+  {
+    "flight_no": "AI447",
+    "from_city": "Cochin",
+    "to_city": "Trivandrum",
+    "depart_time": "2025-08-15 22:00",
+    "arrive_time": "2025-08-23 00:00",
+    "status": "On Time"
+  },
+  {
+    "flight_no": "AI448",
+    "from_city": "Bengaluru",
+    "to_city": "Delhi",
+    "depart_time": "2025-08-17 01:00",
+    "arrive_time": "2025-08-22 00:00",
+    "status": "Boarding"
+  },
+  {
+    "flight_no": "AI449",
+    "from_city": "Kolkata",
+    "to_city": "Delhi",
+    "depart_time": "2025-08-15 23:00",
+    "arrive_time": "2025-08-22 00:00",
+    "status": "Cancelled"
+  },
+  {
+    "flight_no": "AI450",
+    "from_city": "Ahmedabad",
+    "to_city": "Mumbai",
+    "depart_time": "2025-08-14 23:00",
+    "arrive_time": "2025-08-21 17:00",
+    "status": "Landed"
+  }
+]

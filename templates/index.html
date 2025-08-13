@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Airline Chatbot Pro - Home</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+  <link rel="shortcut icon" href="/static/images/airline_icon_v2.ico" type="image/x-icon">
+  <link rel="icon" type="image/x-icon" href="/static/images/airline_icon_v2.ico">
+
+
+  <style>
+    /* Optional inline CSS for professional footer styling */
+    .footer {
+      background: #f8f8f8;
+      padding: 40px 20px;
+      font-size: 14px;
+      color: #333;
+      line-height: 1.6;
+    }
+    .footer h3 {
+      margin-top: 0;
+      margin-bottom: 10px;
+      font-size: 16px;
+      color: #000;
+    }
+    .footer p {
+      margin: 0 0 15px 0;
+    }
+    .footer-link a {
+      color: #007BFF;
+      text-decoration: none;
+    }
+    .footer-link a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <div class="brand"><img src="/static/img/logo.png" alt="logo"> <span>AirlineChatbot Pro</span></div>
+      <nav class="nav"><a href="/">Home</a><a href="/chat">Chat</a><a href="/admin">Admin</a></nav>
+    </div>
+  </header>
+
+  <main class="wrap hero">
+    <div class="col left">
+      <h1>Book flights & check status — faster.</h1>
+      <p class="lead">Use a conversational UI to book, check flight status and manage bookings.</p>
+      <a class="btn primary" href="/chat">Open Chat</a>
+      <a class="btn ghost" href="#booking">Book Now</a>
+
+      <section id="booking" class="booking">
+        <h2>Quick Book</h2>
+        <form id="bookingForm">
+          <div class="row"><input name="name" placeholder="Full name" required></div>
+          <div class="row"><input name="email" placeholder="Email" required></div>
+          <div class="row two"><input name="from_city" placeholder="From" required><input name="to_city" placeholder="To" required></div>
+          <div class="row two"><input type="date" name="depart_date" required><input type="date" name="return_date"></div>
+          <div class="row"><input type="number" name="passengers" value="1" min="1"></div>
+          <div class="row"><button class="btn primary" type="submit">Book Flight</button></div>
+          <div id="bookResult" class="result"></div>
+        </form>
+      </section>
+    </div>
+
+    <aside class="col right">
+      <div class="card status-check">
+        <h3>Check Flight Status</h3>
+        <input id="flightNo" placeholder="Enter flight number (eg AI301)">
+        <button id="checkStatus" class="btn">Check</button>
+        <div id="statusResult" class="result"></div>
+      </div>
+
+      <div class="card contact">
+        <h3>Contact</h3>
+        <p>Phone: +91-80-1234-5678<br>Email: support@airlinechatbot.local</p>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="wrap footer">
+    <div class="footer-about">
+      <h3>About Our Chatbot</h3>
+      <p>
+        Our airline reservation chatbot provides a seamless and intelligent travel experience. It enables users to search and compare flights, check real-time availability, book tickets, and manage reservations efficiently. Engineered for reliability, convenience, and user satisfaction, this solution ensures a smooth and effortless travel planning journey anytime, anywhere.
+      </p>
+    </div>
+
+    <div class="footer-legal">
+      <h3>Legal & Copyright</h3>
+      <p>
+        © 2025 AirlineChatbot Pro. All rights reserved.<br>
+        This software, including all content, designs, and functionalities, is protected under international copyright and intellectual property laws. Any unauthorized use, reproduction, or distribution is strictly prohibited.
+      </p>
+    </div>
+
+    <div class="footer-disclaimer">
+      <h3>Disclaimer</h3>
+      <p>
+        While every effort has been made to ensure the accuracy and reliability of the information provided by this chatbot, AirlineChatbot Pro is not liable for errors, omissions, or any consequences arising from the use of this software. Users are responsible for verifying flight details, prices, and policies before booking. All personal and payment data are processed in accordance with applicable data protection and privacy regulations.
+      </p>
+    </div>
+
+    <div class="footer-link">
+      <a href="https://example.com" target="_blank">Official site</a>
+    </div>
+  </footer>
+  
+
+  <script src="/static/js/main.js"></script>
+</body>
+</html>
