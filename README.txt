@@ -1,19 +1,19 @@
 
-# ✈️ Airline Chatbot Pro
+ ✈️ Airline Chatbot Pro
 
-## Overview
+Overview
 
-**Airline Chatbot Pro** is an advanced web-based chatbot designed to simplify airline bookings, provide PNR and ticket status, and enhance the user experience with a friendly and intuitive interface. Users can interact with the chatbot to get real-time flight details, book tickets, and check official airline information seamlessly.
+Airline Chatbot Pro is an advanced web-based chatbot designed to simplify airline bookings, provide PNR and ticket status, and enhance the user experience with a friendly and intuitive interface. Users can interact with the chatbot to get real-time flight details, book tickets, and check official airline information seamlessly.
 
 ---
 
-## Repo Name
+--> Repo Name
 
 Flight_booking_Chatbot
 
 ---
 
-## Tech Stack
+--> Tech Stack
 
 * **Frontend:** HTML, CSS, JavaScript
 * **Backend:** Python (Flask)
@@ -22,7 +22,7 @@ Flight_booking_Chatbot
 
 ---
 
-## Features
+--> Features
 
 * ✅ Real-time flight search and booking
 * ✅ PNR status checking and ticket details
@@ -34,7 +34,7 @@ Flight_booking_Chatbot
 
 ---
 
-## Installation & Setup
+--> Installation & Setup
 
 1. Clone the repository:
 
@@ -76,7 +76,7 @@ http://127.0.0.1:5000
 
 ---
 
-## How to Use
+--> How to Use
 
 1. Open the chatbot interface.
 2. Search for available flights and select your preferred one.
@@ -86,7 +86,7 @@ http://127.0.0.1:5000
 
 ---
 
-## Official Description
+--> Official Description
 
 Airline Chatbot Pro - revolutionizes airline bookings by providing an intelligent chatbot that assists users at every step. From flight search to booking confirmation and PNR status checking, this chatbot ensures a seamless experience with minimal effort.
 
